@@ -1,0 +1,6 @@
+@use 'tokens';
+@mixin wide {
+  @media (min-width: tokens.$wide) {
+    @content;
+  }
+}

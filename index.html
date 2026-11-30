@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="A starting point for creative frontend experiments." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>Creative Starter</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <a href="#main" aria-label="Creative Starter home"
+        ><span aria-hidden="true">✳</span> Creative Starter</a
+      ><a href="#workspace">Workspace ↓</a>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="title">
+        <h1 id="title">Let's Create<br />Something <em>Amazing.</em></h1>
+        <a class="down" href="#workspace" aria-label="Scroll to workspace">↓</a>
+      </section>
+      <section id="workspace" class="workspace" aria-labelledby="workspace-title">
+        <h2 id="workspace-title">Workspace</h2>
+        <div data-canvas hidden></div>
+        <a href="#main">Back to top ↑</a>
+      </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

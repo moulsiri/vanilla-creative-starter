@@ -1,0 +1,5 @@
+node_modules
+dist
+dist-labs
+package-lock.json
+*.gltf

@@ -1,0 +1,11 @@
+@import 'tailwindcss' source(none);
+@source '../../../index.html';
+@source '../../components';
+@source '../../main.js';
+@import '../css/base.css';
+@import '../../components/starter.css';
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --font-display: var(--serif);
+}

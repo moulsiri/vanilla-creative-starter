@@ -1,0 +1,9 @@
+@use '../css/base.css';
+@use '../../components/starter.css';
+@use 'tokens';
+@use 'mixins';
+.reading-width {
+  @include mixins.wide {
+    max-inline-size: tokens.$reading-width;
+  }
+}

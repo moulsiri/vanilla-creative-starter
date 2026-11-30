@@ -1,0 +1,81 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f6f2;
+  --ink: #232521;
+  --rule: #cbcfc5;
+  --space: clamp(1.25rem, 5vw, 5rem);
+  --sans: 'Studio Sans', Arial, sans-serif;
+  --serif: Georgia, serif;
+}
+/* Place a licensed WOFF2 in public/assets/fonts and uncomment the registration.
+@font-face { font-family:'Studio Sans'; src:url('/assets/fonts/studio.woff2') format('woff2'); font-display:swap; }
+*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 var(--sans);
+}
+img,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+[hidden] {
+  display: none !important;
+}
+.stack > * + * {
+  margin-block-start: 1rem;
+}
+.container {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: var(--space);
+}
+.sr-only,
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+.skip:focus {
+  position: absolute;
+  z-index: 1;
+  background: var(--paper);
+  padding: 1rem;
+}
+[data-canvas] {
+  width: 100%;
+  height: clamp(16rem, 55vh, 42rem);
+  position: relative;
+}
+[data-canvas] canvas {
+  width: 100%;
+  height: 100%;
+}

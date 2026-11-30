@@ -1,0 +1,79 @@
+.mast,
+.hero,
+.workspace {
+  margin-inline: var(--space);
+}
+.mast {
+  min-height: 5rem;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.mast a,
+.down {
+  text-decoration: none;
+}
+.mast a:first-child {
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+.mast span {
+  display: inline-block;
+  margin-inline-end: 0.4rem;
+  font-size: 1.4em;
+}
+.mast a:last-child,
+.workspace a {
+  font-size: 0.875rem;
+}
+.hero {
+  min-height: calc(100svh - 5rem);
+  display: grid;
+  align-content: center;
+  position: relative;
+  padding-block: 5rem;
+}
+.hero h1 {
+  font-size: clamp(2.8rem, 8.5vw, 9rem);
+  font-weight: 450;
+  letter-spacing: -0.075em;
+  line-height: 0.98;
+}
+.hero em {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.075em;
+}
+.down {
+  position: absolute;
+  bottom: 2rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+}
+.workspace {
+  min-height: 85svh;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  align-content: space-between;
+  gap: 2rem;
+  padding-block: var(--space);
+}
+.workspace h2 {
+  font-size: clamp(2rem, 5vw, 5rem);
+  font-weight: 450;
+  letter-spacing: -0.055em;
+}
+@media (max-width: 36rem) {
+  .mast {
+    min-height: 4rem;
+  }
+  .hero {
+    min-height: calc(100svh - 4rem);
+  }
+}

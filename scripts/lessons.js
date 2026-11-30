@@ -1,0 +1,28 @@
+// This catalog powers the picker and the generator. Each file exports one lesson.
+export const lessons = [
+  ['tweens', 'Tween methods', 'animation'],
+  ['timeline', 'Timeline, stagger and easing', 'animation'],
+  ['reveal', 'Text reveal', 'animation'],
+  ['responsive', 'Responsive animation', 'animation'],
+  ['scroll', 'ScrollTrigger, pin and scrub', 'animation', 'scrollTrigger'],
+  ['rotate', 'Rotating object', 'webgl'],
+  ['light', 'Lighting and shadows', 'webgl'],
+  ['texture', 'Textures and materials', 'webgl'],
+  ['model', 'Load a glTF model', 'webgl'],
+  ['pointer', 'Pointer tracking', 'webgl'],
+  ['camera', 'Scroll-driven camera', 'webgl', 'scrollTrigger'],
+  ['points', 'Point particles', 'webgl'],
+  ['pick', 'Raycasting', 'webgl'],
+  ['post', 'Post-processing', 'webgl'],
+  ['glsl', 'GLSL surface', 'webgl', 'shader'],
+  ['nodes', 'Animated TSL material', 'webgpu', 'shader'],
+  ['object', 'WebGPU renderer and fallback', 'webgpu'],
+  ['triangle', 'Native render pipeline', 'native'],
+  ['compute', 'Compute-driven particles', 'native', 'shader'],
+].map(([id, title, group, needs]) => ({
+  id,
+  title,
+  group,
+  needs,
+  file: 'examples/' + group + '/' + id + '.js',
+}));

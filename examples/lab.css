@@ -1,0 +1,47 @@
+.lab {
+  max-width: 65rem;
+  margin: auto;
+  padding: var(--space);
+}
+.lab header {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 1rem;
+}
+.lab select,
+.lab button {
+  max-width: 100%;
+  padding: 0.45em;
+}
+.lab section {
+  padding-block: 1.5rem;
+}
+.lab h2 {
+  margin-bottom: 1rem;
+}
+.lab #stage {
+  min-height: 5rem;
+}
+.lab [data-canvas] {
+  height: clamp(16rem, 55svh, 38rem);
+}
+.lab [data-tiles] {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 2rem 1rem;
+}
+.lab [data-tile] {
+  width: 3rem;
+  aspect-ratio: 1;
+  background: #56877d;
+  border-radius: 0.5rem;
+}
+.lab .scroll-runway {
+  min-height: 180vh;
+}
+.lab [data-words] span {
+  display: inline-block;
+}
+.lab #status {
+  margin-block: 1rem;
+}
